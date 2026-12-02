@@ -3,5 +3,7 @@
 </div>
 
 <div align="center">
-  <img src="https://demolab.com..." alt="hmm github wip..." />
+
+[![Typing SVG](https://demolab.com...)](https://git.io/typing-svg)
+
 </div>
