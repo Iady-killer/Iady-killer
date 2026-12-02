@@ -4,6 +4,6 @@
 
 <div align="center">
 
-[![Typing SVG](https://demolab.com...)](https://git.io/typing-svg)
+$\color{#EDDE8C}{\textsf{hmm github wip...}}$
 
 </div>
