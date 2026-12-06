@@ -5,6 +5,6 @@
 
 <div align="center">
 
-$\color{#EDDE8C}{\textsf{hmm github wip...}}$
+$\color{#97af50}{\textsf{hmm github wip...}}$
 
 </div>
